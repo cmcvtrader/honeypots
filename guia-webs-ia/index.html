@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crea tu web con IA gratis: guía paso a paso | CMCV Trader</title>
+<meta name="description" content="Guía gratuita para montar tu web con IA sin saber programar: contenido, diseño con v0, pulido con OpenCode y Nemotron, publicación gratis en GitHub y dominio propio.">
+<link rel="canonical" href="https://cmcvtrader.github.io/honeypots/guia-webs-ia/">
+<meta property="og:title" content="Crea tu web con IA gratis: guía paso a paso">
+<meta property="og:description" content="El proceso entero para montar cualquier web con IA, sin saber programar y sin pagar herramientas.">
+<meta property="og:type" content="article">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="2f47d8c5-e01f-4c25-9ca4-a27578224e11"></script>
+<style>
+:root{--crema:#f7f0e1;--dorado:#c9a227;--tinta:#2b2118;--suave:#5a4b37}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--crema);color:var(--tinta);line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+.kicker{font-family:Helvetica,Arial,sans-serif;letter-spacing:.18em;font-size:13px;color:var(--dorado);font-weight:700;text-transform:uppercase}
+h1{font-size:42px;line-height:1.15;margin:14px 0}h2{font-size:28px;margin:44px 0 12px;border-top:2px solid var(--dorado);padding-top:26px}
+p,li{font-size:18px}.sub{font-size:20px;color:var(--suave)}
+pre{background:var(--tinta);color:var(--crema);padding:18px;border-radius:10px;overflow-x:auto;font-size:15px;white-space:pre-wrap}
+code{font-family:Menlo,Consolas,monospace}
+.card{background:#fff8ec;border:1px solid #e5d5ae;border-radius:14px;padding:26px;margin:30px 0}
+input{width:100%;padding:14px;margin:8px 0;border:1px solid #d8c491;border-radius:8px;font-size:17px;background:#fff}
+button{width:100%;padding:16px;background:var(--dorado);color:#fff;border:0;border-radius:8px;font-size:18px;font-weight:700;cursor:pointer}
+.small{font-size:14px;color:var(--suave)}
+#guia{display:none}.cta{background:var(--tinta);color:var(--crema);border-radius:14px;padding:30px;margin-top:50px}
+.cta a{color:var(--dorado);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:17px}td,th{border-bottom:1px solid #e5d5ae;padding:10px;text-align:left}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="kicker">Guía gratuita · CMCV Trader</p>
+<h1>Crea tu web con IA gratis</h1>
+<p class="sub">El proceso entero para montar cualquier web con IA, sin saber programar: el contenido con IA, el diseño con v0, el pulido con OpenCode y Nemotron, publicada gratis en GitHub con tu dominio propio.</p>
+
+<div class="card" id="captura">
+<h2 style="border:0;margin-top:0;padding-top:0">Te envío la guía</h2>
+<p>Déjame tu nombre y tu email o WhatsApp y te abro la guía completa al momento.</p>
+<form id="form">
+<input name="nombre" placeholder="Tu nombre" required>
+<input name="contacto" placeholder="Tu email o WhatsApp" required>
+<button type="submit">Quiero la guía</button>
+<p class="small">Te envío la guía y, de vez en cuando, recursos útiles para tu negocio. Sin spam.</p>
+</form>
+</div>
+
+<div id="guia">
+<h2>Lo que vas a necesitar</h2>
+<table>
+<tr><th>Herramienta</th><th>Para qué</th><th>Coste</th></tr>
+<tr><td>ChatGPT o Nemotron</td><td>Generar el contenido</td><td>Gratis</td></tr>
+<tr><td>v0.dev</td><td>Crear el diseño visual</td><td>Gratis con límite</td></tr>
+<tr><td>OpenCode + NVIDIA</td><td>Pulir el código con un agente</td><td>Gratis</td></tr>
+<tr><td>GitHub</td><td>Publicar la web</td><td>Gratis</td></tr>
+<tr><td>Dominio .es o .com</td><td>Tu dirección propia</td><td>~7-10 €/año</td></tr>
+</table>
+
+<h2>Paso 0: decide qué web vas a montar</h2>
+<p>Antes de tocar ninguna herramienta, contesta tres preguntas: qué es, qué tiene que hacer el visitante al llegar —una sola cosa— y con qué la vas a llenar. Datos reales: sin datos reales la IA rellena con humo, y el humo se nota.</p>
+
+<h2>Paso 1: genera el contenido con IA</h2>
+<pre>Actúa como un copywriter experto en páginas web.
+Necesito el contenido para una landing page:
+- Qué es: [tu negocio en una frase]
+- Para quién es: [tipo de visitante]
+- Objetivo: [que llamen / que escriban / que reserven]
+- Datos reales: [nombre, servicios, zona, contacto]
+- Prueba: [reseñas reales, literales, sin inventar]
+Genera titular, subtítulo, 3 servicios, sobre nosotros,
+prueba social, llamada a la acción y pie de contacto.
+Tono profesional y cercano. Nada de frases genéricas.</pre>
+
+<h2>Paso 2: crea el diseño con v0.dev</h2>
+<p>Cuenta gratuita en v0.dev y este encargo: «Crea una landing page profesional y moderna, responsive, con hero, servicios, sobre nosotros, reseñas y footer. Aquí está el contenido:» y pegas lo generado. Itera en el chat hasta que te guste y extrae el código.</p>
+
+<h2>Paso 3: pule el código con OpenCode y Nemotron</h2>
+<p>OpenCode es un agente gratuito que vive en tu terminal. Se instala con un comando:</p>
+<pre>curl -fsSL https://opencode.ai/install | bash</pre>
+<p>Crea tu clave gratuita en build.nvidia.com, dentro de OpenCode escribe <code>/connect</code>, elige Nvidia, pega la clave y con <code>/models</code> selecciona Nemotron. Regla de oro: una clave nunca se pega en un chat. Pídele que adapte el diseño a tu marca, revise el móvil y prepare la publicación.</p>
+
+<h2>Paso 4: publica gratis en GitHub</h2>
+<p>Cuenta gratuita en GitHub, repositorio nuevo, sube los archivos y activa Settings → Pages. En minutos tu web está online con un enlace que puedes enviar. Sin pagar hosting.</p>
+
+<h2>Paso 5: dominio propio y medición</h2>
+<p>Compra tu dominio .es o .com y conéctalo en los ajustes de Pages. Añade Umami para medir visitas sin cookies y da de alta la web en Google Search Console para que Google la encuentre.</p>
+
+<h2>Checklist final</h2>
+<ul>
+<li>Decidí qué web monto y qué debe hacer el visitante</li>
+<li>Generé el contenido con datos reales</li>
+<li>Creé el diseño en v0 y extraje el código</li>
+<li>Lo pulí con OpenCode y Nemotron</li>
+<li>Publiqué en GitHub Pages</li>
+<li>Conecté mi dominio y la medición</li>
+</ul>
+
+<div class="cta">
+<p><strong>¿Prefieres que te la monte yo?</strong></p>
+<p>Si prefieres dedicar tu tiempo a tu negocio, escríbeme y lo vemos: <a href="https://wa.me/34635558042?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20web%20para%20mi%20negocio" data-umami-event="clic-whatsapp">WhatsApp</a>.</p>
+</div>
+</div>
+</div>
+<script>
+document.getElementById('form').addEventListener('submit', async function(e){
+  e.preventDefault();
+  var nombre=this.nombre.value.trim(), contacto=this.contacto.value.trim();
+  try{
+    await fetch('https://ulgzpjvpmamecsbyyldn.supabase.co/rest/v1/leads',{
+      method:'POST',
+      headers:{'apikey':'sb_publishable_MWP2a1Kh65mYHCn5C1KWOA_Y4R5Eo7V','Authorization':'Bearer sb_publishable_MWP2a1Kh65mYHCn5C1KWOA_Y4R5Eo7V','Content-Type':'application/json','Prefer':'return=minimal'},
+      body:JSON.stringify({nombre:nombre,email:contacto,empresa:'',reto:'Guía webs con IA',estado:'nuevo',origen:'honeypot-guia-webs'})
+    });
+    await fetch('https://formspree.io/f/mgoljjor',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nombre:nombre,contacto:contacto,origen:'honeypot-guia-webs'})});
+  }catch(err){}
+  document.getElementById('captura').style.display='none';
+  document.getElementById('guia').style.display='block';
+  window.scrollTo(0,0);
+});
+</script>
+</body>
+</html>
